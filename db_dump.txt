@@ -1,0 +1,17 @@
+DATABASE CONTENT DUMP
+=====================
+ID: 1
+Title: bahu bali
+Trailer URL: [uploads/trailers/trailer_6991f4a098cd65.76815963.mp4]
+Empty: NO
+---------------------
+ID: 2
+Title: robot
+Trailer URL: [uploads/trailers/trailer_6991f677a92f87.34307655.mp4]
+Empty: NO
+---------------------
+ID: 3
+Title: hsdshfh
+Trailer URL: [uploads/trailers/trailer_6991f845a44738.17428647.mp4]
+Empty: NO
+---------------------
